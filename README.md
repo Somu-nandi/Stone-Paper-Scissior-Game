@@ -2,42 +2,38 @@ Rock-Paper-Scissors Game 🎮
 
 This is a simple game where you can play Rock, Paper, Scissors against the computer. The computer chooses randomly, and the game shows who wins.
 
-How to Play
+🎮 How to Play
 
 Click on Rock, Paper, or Scissors.
 
 The computer will also choose one.
 
-The game will tell you if you win, lose, or it’s a draw.
+The game will tell you if you win, lose, or it's a draw.
 
-Your score and the computer’s score will be updated automatically.
+Your score and the computer's score will be updated automatically.
 
-Features
+🚀 Live Demo
 
-Easy to play
+Play the game directly in your browser:
 
-Shows the result of each round
+👉 https://somu-nandi.github.io/Stone-Paper-Scissior-Game/
 
-Keeps track of scores
+🧰 Built With
 
-Changes colors for win, loss, and draw
+HTML – Structure of the game
 
-How to Run
+CSS – Styling and colors
+
+JavaScript – Game logic and interactivity
+
+📂 How to Run Locally
 
 Download or clone the project.
 
-Open the file index.html in your browser.
+Open the index.html file in your browser.
 
 Start playing!
 
-Built With
-
-HTML
-
-CSS
-
-JavaScript
-
-License
+📄 License
 
 This project is free to use.
